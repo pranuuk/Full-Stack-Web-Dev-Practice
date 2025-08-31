@@ -1,0 +1,78 @@
+*{
+    background-color: black;
+    color: white;
+}
+
+h1{
+     transition-delay: .4s;
+    transition:background-color 0.4s cubic-bezier(2,4,5,1),transform 0.2s ease-out;
+}
+
+h1:hover{
+    color: #cbe73c;
+    transform:scale(1.1);
+    text-shadow:0 4px 15px rgba(255, 255, 255, 1);
+}
+.btn{
+    background:#96b5cb;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    transition-delay: .4s;
+    transition:background-color 0.4s cubic-bezier(2,4,5,1),transform 0.2s ease-out;
+}
+.btn:hover{
+    background:#77e6ff;
+    transform:scale(1.05);
+    box-shadow:0 4px 15px rgba(255, 255, 255, 1);
+    border-radius:15px;
+}
+.btn:active{
+    transform:scale(0.95);
+    box-shadow:0 2px 10px rgba(113, 41, 230, 0.97);
+}
+img{
+    opacity: 1;
+    transition: scale(1.05);
+}
+.ball{
+    width: 60px;
+    height: 60px;
+    background: #96b5cb;
+    border-radius: 50%;
+    position: relative;
+    /* align-items: center; */
+    /* animation-duration: 1s; */
+    animation: bounce 1s 6 alternate ease-in-out;
+}
+@keyframes bounce {
+    from{
+        top: 0;
+        background: #96b5cb;
+    }
+    to{
+        top: 100px;
+        bottom: 100px;
+        /* left: 100px;
+        right: 100px; */
+        background: #96b5cb;
+        box-shadow: 0 4px 15px rgba(113, 41, 230, 0.97);
+    }
+}
+.spinner{
+    width: 50px;
+    height: 50px;
+    background: teal;
+    border: 5px solid rebeccapurple;
+    border-top: 5px solid royalblue;
+    border-radius: 50%;
+    align-items: center;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+@keyframes spin {
+    0%{transform:rotate(0deg);}
+    100%{transform:rotate(360deg);}
+}

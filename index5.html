@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="box">
+        This is A BOX MODEL
+    </div>
+    <div class="box">
+        <p>paragraph</p>
+    </div>
+    <center><h1>Day 6</h1></center>
+        <center><h2>css units</h2></center>
+
+        <div class="box-px">200px wide (fixed size)
+
+            <div class="box-parcent">50% wide (relative to parent)</div>
+        </div>
+
+        <div class="box-parcent">50% wide (relative to parent)</div>
+
+        <div class="parent-em">Parent font-size = 20px
+            <div class="children-em">
+                Child font-size = 2em (2 times parent font-size)
+            </div>
+        </div>
+
+        <div class="box-rem">
+            This is 2rem (always 32px, no matter parent font-size)
+        </div>
+
+        <table border="1px" style="width:50%; text-align: center; margin-top: 20px; border-collapse: collapse;">
+            <tr>
+                <th>Unit</th>
+                <th>Meaning</th>
+             </tr>
+             <tr>
+                <td>%</td>
+                <td>Percentage relative to parent element</td>
+             </tr>
+             <tr>
+                <td>em</td>
+                <td>Relative to font-size of parent element</td>
+             </tr>
+             <tr>
+                <td>rem</td>
+                <td>Relative to font-size of root element</td>
+             </tr>
+             <tr>
+                <td>vw</td>
+                <td>Relative to width of viewport(% of viewport width)</td>
+             </tr>
+             <tr>
+                <td>vh</td><td>Relative to height of viewport(% of viewport height)</td>
+             </tr>
+             <tr>
+                <td>vmin</td>
+                <td>Relative to smaller dimension of viewport(width or height)</td>
+             </tr>
+                <tr>
+                    <td>vmax</td>
+                    <td>Relative to larger dimension of viewport(width or height)</td>
+                </tr>
+        </table>
+
+        <div style="font-size: 16px;">
+                This text is 16px
+            <p style="font-size: 2em;">
+                This text is 2em (32px)
+            </p>
+
+        </div>
+
+        <center><h2>css Position</h2></center>
+<table border="1px" style="width:50%; text-align: center; margin-top: 20px; border-collapse: collapse;">
+    <tr>
+        <th>Value</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>static</td>
+        <td>Default value. Elements are positioned according to the normal flow of the page.</td>   
+    </tr>
+    <tr>
+        <td>relative</td>
+        <td>Element is positioned relative to its normal position. You can use the top, bottom, left, and right properties to move the element from its normal position.</td>
+    </tr>
+    <tr>
+        <td>absolute</td>
+        <td>Relative to nearest positioned parent</td>
+    </tr>
+
+    <tr>
+        <td>fixed</td>
+        <td>Element is positioned relative to the browser window. It will not move when the page is scrolled.</td>
+    </tr>
+    <tr>
+
+        <td>sticky</td>
+        <td>Element is treated as relative positioned until it crosses a specified point, then it is treated as fixed positioned.</td>
+
+    </tr>
+</table>
+<div
+
+style="position: relative; border: 2px solid black; height: 150px; width: 300px; margin-top: 20px; left:100px;">
+    This is a relative container
+    <div style="position: absolute; top: 20px; right: 20px; border: 2px solid red; padding: 10px; background-color: tomato; color: white;">
+        This is an absolute box
+    </div>
+</div>
+
+<!-- fixed -->
+
+<div>
+    <div style="position: fixed; bottom: 10px; right: 10px; border: 2px solid blue; padding: 10px; background-color: lightblue; visibility: hidden;">
+        This is a fixed box
+    </div>
+</div>
+ 
+
+<div class="card">
+    <img src="ChatGPT Image Apr 4, 2025, 04_11_18 PM.png" width="100%">
+    <h2>PRANATHI SAI</h2>
+    <strong>Frontend Development</strong>
+</div>
+
+
+</body>
+</html>
